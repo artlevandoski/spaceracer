@@ -1,3 +1,5 @@
+<img width="1280" height="720" alt="Space-Racer-Shelf-Card-Official-Logo-1280x720" src="https://github.com/user-attachments/assets/1d46e719-b7ae-486d-b921-416c731b9d82" />
+
 # Space Racer
 
 A tabletop racing game for the [Board](https://board.fun) console. Place a racer wedge in the glowing starting area, slide it between lanes to dodge oncoming ships, and see how many you can pass.
