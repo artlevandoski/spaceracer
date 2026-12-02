@@ -1,0 +1,44 @@
+# ---- Unity generated ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# IDE / solution files Unity regenerates
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+.vs/
+.idea/
+.vscode/
+
+# Build output and crash leftovers
+*.apk
+*.aab
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# ---- Source material kept locally, not in the repo ----
+/Space Racer Branding and Assets/
+/space-racer-0.0.13-13.webapp/
+/board-connect-windows-amd64.exe
+/fun.board-3.3.0.tgz
+/arcade_v1.4.2.tflite

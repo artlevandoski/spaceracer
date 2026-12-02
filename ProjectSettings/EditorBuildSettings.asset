@@ -1,0 +1,13 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/SpaceRacer/Scenes/SpaceRacer.unity
+    guid: 0facb083b4756be4bb3cb0ad5c4c95f1
+  m_configObjects:
+    fun.board.input.settings: {fileID: 11400000, guid: 545f06b56ff62104a9dac3d7514df7b9, type: 2}
+    fun.board.settings: {fileID: 11400000, guid: f18d6b33ebca6844088df8487c663e6c, type: 2}
